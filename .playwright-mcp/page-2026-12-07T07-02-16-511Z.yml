@@ -1,0 +1,126 @@
+- generic [ref=f2e10]:
+  - complementary [ref=f2e11]:
+    - link "Handy.Pro ADMIN" [ref=f2e12] [cursor=pointer]:
+      - /url: /admin/dashboard
+      - generic [ref=f2e16]: Handy.Pro
+      - generic [ref=f2e17]: ADMIN
+    - generic [ref=f2e18]: ADMIN WORKSPACE
+    - navigation [ref=f2e19]:
+      - link "Dashboard" [ref=f2e20] [cursor=pointer]:
+        - /url: /admin/dashboard
+      - link "Providers" [ref=f2e27] [cursor=pointer]:
+        - /url: /admin/providers
+    - generic [ref=f2e34]:
+      - generic [ref=f2e40]:
+        - strong [ref=f2e41]: Administrator access
+        - generic [ref=f2e42]: Provider information is confidential.
+      - button "Sign out" [ref=f2e43] [cursor=pointer]
+      - generic [ref=f2e48]:
+        - generic [ref=f2e49]: UA
+        - generic [ref=f2e50]:
+          - strong [ref=f2e51]: UI Audit Admin
+          - generic [ref=f2e52]: Administrator
+  - generic [ref=f2e56]:
+    - banner [ref=f2e57]:
+      - generic [ref=f2e58]: Administration/Provider review
+      - generic [ref=f2e59]:
+        - generic [ref=f2e60]: Admin workspace
+        - generic [ref=f2e65]: UI Audit Admin
+        - generic [ref=f2e66]: UA
+    - main [ref=f2e67]:
+      - generic [ref=f2e68]:
+        - link "Back to providers" [ref=f2e69] [cursor=pointer]:
+          - /url: /admin/providers
+        - generic [ref=f2e72]: Provider review
+      - generic [ref=f2e73]:
+        - generic [ref=f2e78]:
+          - generic [ref=f2e79]: PROVIDER APPLICATION
+          - heading "UI Review Alpha" [level=1] [ref=f2e80]
+          - generic [ref=f2e81]: ui-review-alpha-1796626781664@example.test · +1 555 0200
+        - generic [ref=f2e82]: Pending
+        - generic [ref=f2e86]:
+          - button "Reject application" [ref=f2e87] [cursor=pointer]
+          - button "Approve provider" [ref=f2e88] [cursor=pointer]
+      - generic [ref=f2e92]:
+        - generic [ref=f2e93]:
+          - generic [ref=f2e94]:
+            - generic [ref=f2e100]:
+              - generic [ref=f2e101]: PERSONAL INFORMATION
+              - heading "Contact details" [level=2] [ref=f2e102]
+            - generic [ref=f2e103]:
+              - generic [ref=f2e104]:
+                - generic [ref=f2e105]: Full name
+                - strong [ref=f2e106]: UI Review Alpha
+              - generic [ref=f2e107]:
+                - generic [ref=f2e108]: Email address
+                - strong [ref=f2e109]: ui-review-alpha-1796626781664@example.test
+              - generic [ref=f2e110]:
+                - generic [ref=f2e111]: Phone number
+                - strong [ref=f2e112]: +1 555 0200
+              - generic [ref=f2e113]:
+                - generic [ref=f2e114]: Application submitted
+                - strong [ref=f2e115]: Dec 7, 2026
+          - generic [ref=f2e116]:
+            - generic [ref=f2e123]:
+              - generic [ref=f2e124]: PROFESSIONAL PROFILE
+              - heading "Services and experience" [level=2] [ref=f2e125]
+            - generic [ref=f2e126]:
+              - generic [ref=f2e127]:
+                - generic [ref=f2e128]: Years of experience
+                - strong [ref=f2e129]: 4 years
+              - generic [ref=f2e130]:
+                - generic [ref=f2e131]: Service categories
+                - strong [ref=f2e132]: Cleaning
+              - generic [ref=f2e133]:
+                - generic [ref=f2e134]: Skills
+                - generic [ref=f2e135]:
+                  - generic [ref=f2e136]: Installation
+                  - generic [ref=f2e137]: Repair
+              - generic [ref=f2e138]:
+                - generic [ref=f2e139]: Professional bio
+                - paragraph [ref=f2e140]: A professional with practical field experience.
+          - generic [ref=f2e141]:
+            - generic [ref=f2e147]:
+              - generic [ref=f2e148]: SERVICE AREA
+              - heading "Location" [level=2] [ref=f2e149]
+            - generic [ref=f2e155]:
+              - strong [ref=f2e156]: Denver, Colorado
+              - paragraph [ref=f2e157]: 22 Audit Lane · 80202
+          - generic [ref=f2e158]:
+            - generic [ref=f2e164]:
+              - generic [ref=f2e165]: PRIVATE VERIFICATION
+              - heading "Uploaded documents" [level=2] [ref=f2e166]
+              - paragraph [ref=f2e167]: Visible to authorized administrators only.
+            - generic [ref=f2e168]:
+              - generic [ref=f2e169]:
+                - generic [ref=f2e174]:
+                  - strong [ref=f2e175]: Identity verification
+                  - generic [ref=f2e176]: identity.pdf · Uploaded Dec 7, 2026
+                - link "View document" [ref=f2e177] [cursor=pointer]:
+                  - /url: /api/admin/providers/6b16595e3c74aaf8699a460a/documents/6b16595e3c74aaf8699a460b
+              - generic [ref=f2e180]:
+                - generic [ref=f2e185]:
+                  - strong [ref=f2e186]: Address proof
+                  - generic [ref=f2e187]: address.pdf · Uploaded Dec 7, 2026
+                - link "View document" [ref=f2e188] [cursor=pointer]:
+                  - /url: /api/admin/providers/6b16595e3c74aaf8699a460a/documents/6b16595e3c74aaf8699a460c
+        - complementary [ref=f2e191]:
+          - generic [ref=f2e192]:
+            - generic [ref=f2e193]: REVIEW SUMMARY
+            - heading "Application status" [level=2] [ref=f2e194]
+            - generic [ref=f2e195]: Pending
+            - generic [ref=f2e199]:
+              - generic [ref=f2e200]: Submitted
+              - strong [ref=f2e201]: Dec 7, 2026
+            - generic [ref=f2e202]:
+              - generic [ref=f2e203]: Last reviewed
+              - strong [ref=f2e204]: —
+            - generic [ref=f2e205]:
+              - button "Approve provider" [ref=f2e206] [cursor=pointer]
+              - button "Reject application" [ref=f2e210] [cursor=pointer]
+          - generic [ref=f2e217]:
+            - strong [ref=f2e218]: Confidential information
+            - paragraph [ref=f2e219]: Profile details and identity documents are private. Handle all application data securely.
+    - contentinfo [ref=f2e220]:
+      - generic [ref=f2e221]: © 2025 Handy Pro Network
+      - generic [ref=f2e222]: Restricted administration workspace

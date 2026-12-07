@@ -1,0 +1,49 @@
+- main [ref=f1e3]:
+  - generic [ref=f1e4]:
+    - link "Handy.Pro" [ref=f1e5] [cursor=pointer]:
+      - /url: /dashboard
+    - generic [ref=f1e10]:
+      - generic [ref=f1e11]: THE SERVICE PROFESSIONAL NETWORK
+      - heading [level=1] [ref=f1e12]:
+        - text: Good work deserves
+        - emphasis [ref=f1e13]: better opportunities.
+      - paragraph [ref=f1e14]: Build a trusted profile, share your expertise, and connect with people who value great work.
+      - generic [ref=f1e15]:
+        - generic [ref=f1e16]:
+          - generic [ref=f1e17]: JM
+          - generic [ref=f1e18]: AR
+          - generic [ref=f1e19]: SK
+        - generic [ref=f1e20]:
+          - generic [ref=f1e21]: ★★★★★
+          - generic [ref=f1e22]: Built for independent professionals
+    - generic [ref=f1e23]:
+      - generic [ref=f1e24]: © 2025 Handy Pro Network
+      - generic [ref=f1e25]: Secure provider onboarding
+  - generic [ref=f1e26]:
+    - generic [ref=f1e27]:
+      - generic [ref=f1e28]:
+        - generic [ref=f1e33]: PROVIDER PORTAL
+        - heading "Welcome back" [level=2] [ref=f1e34]
+        - paragraph [ref=f1e35]: Sign in to manage your provider profile and application.
+      - generic [ref=f1e36]:
+        - generic [ref=f1e37]:
+          - generic [ref=f1e38]: Email address
+          - textbox "Email address" [ref=f1e39]:
+            - /placeholder: you@example.com
+        - generic [ref=f1e40]:
+          - generic [ref=f1e41]: Password
+          - textbox "Password" [ref=f1e42]:
+            - /placeholder: At least 8 characters
+        - button "Sign in" [ref=f1e43] [cursor=pointer]
+      - generic [ref=f1e46]:
+        - text: New to Handy Pro?
+        - link "Create an account" [ref=f1e47] [cursor=pointer]:
+          - /url: /register
+    - generic [ref=f1e48]:
+      - text: By continuing, you agree to our
+      - link "Terms" [ref=f1e49] [cursor=pointer]:
+        - /url: "#terms"
+      - text: and
+      - link "Privacy Policy" [ref=f1e50] [cursor=pointer]:
+        - /url: "#privacy"
+      - text: .

@@ -1,0 +1,104 @@
+- generic [ref=e9]:
+  - generic [ref=e10]:
+    - complementary [ref=e11]:
+      - link "Handy.Pro ADMIN" [ref=e12] [cursor=pointer]:
+        - /url: /admin/dashboard
+        - generic [ref=e16]: Handy.Pro
+        - generic [ref=e17]: ADMIN
+      - generic [ref=e18]: ADMIN WORKSPACE
+      - navigation [ref=e19]:
+        - link "Dashboard" [ref=e20] [cursor=pointer]:
+          - /url: /admin/dashboard
+        - link "Providers" [ref=e27] [cursor=pointer]:
+          - /url: /admin/providers
+      - generic [ref=e34]:
+        - generic [ref=e40]:
+          - strong [ref=e41]: Administrator access
+          - generic [ref=e42]: Provider information is confidential.
+        - button "Sign out" [ref=e43] [cursor=pointer]
+        - generic [ref=e48]:
+          - generic [ref=e49]: UA
+          - generic [ref=e50]:
+            - strong [ref=e51]: UI Audit Admin
+            - generic [ref=e52]: Administrator
+    - generic [ref=e56]:
+      - banner [ref=e57]:
+        - generic [ref=e58]: Administration/Dashboard
+        - generic [ref=e59]:
+          - generic [ref=e60]: Admin workspace
+          - generic [ref=e65]: UI Audit Admin
+          - generic [ref=e66]: UA
+      - main [ref=e67]:
+        - generic [ref=e68]:
+          - generic [ref=e69]:
+            - generic [ref=e70]: ADMINISTRATION
+            - heading "Dashboard" [level=1] [ref=e71]
+            - paragraph [ref=e72]: A clear view of provider applications and review activity.
+          - button "Refresh data" [ref=e73] [cursor=pointer]
+        - generic [ref=e77]:
+          - article [ref=e78]:
+            - generic [ref=e86]: Total providers
+            - strong [ref=e87]: "2"
+            - generic [ref=e88]: All registered providers
+          - link "Pending applications 2 Waiting for review" [ref=e89] [cursor=pointer]:
+            - /url: /admin/providers?status=pending
+            - generic [ref=e97]: Pending applications
+            - strong [ref=e98]: "2"
+            - generic [ref=e99]: Waiting for review
+          - link "Approved providers 0 Ready to get started" [ref=e100] [cursor=pointer]:
+            - /url: /admin/providers?status=approved
+            - generic [ref=e108]: Approved providers
+            - strong [ref=e109]: "0"
+            - generic [ref=e110]: Ready to get started
+          - link "Rejected applications 0 Review completed" [ref=e111] [cursor=pointer]:
+            - /url: /admin/providers?status=rejected
+            - generic [ref=e120]: Rejected applications
+            - strong [ref=e121]: "0"
+            - generic [ref=e122]: Review completed
+        - generic [ref=e123]:
+          - generic [ref=e124]:
+            - generic [ref=e125]:
+              - generic [ref=e126]: LATEST ACTIVITY
+              - heading "Recent providers" [level=2] [ref=e127]
+              - paragraph [ref=e128]: Recently submitted applications and profile updates.
+            - link "All providers" [ref=e129] [cursor=pointer]:
+              - /url: /admin/providers
+          - table [ref=e133]:
+            - rowgroup [ref=e134]:
+              - row [ref=e135]:
+                - columnheader "Provider" [ref=e136]
+                - columnheader "Service category" [ref=e137]
+                - columnheader "Submission date" [ref=e138]
+                - columnheader "Application status" [ref=e139]
+                - columnheader "Actions" [ref=e140]
+            - rowgroup [ref=e141]:
+              - row [ref=e142]:
+                - cell "UR UI Review Beta ui-review-beta-1796626781664@example.test" [ref=e143]:
+                  - generic [ref=e144]:
+                    - generic [ref=e145]: UR
+                    - generic [ref=e146]:
+                      - strong [ref=e147]: UI Review Beta
+                      - generic [ref=e148]: ui-review-beta-1796626781664@example.test
+                - cell "Carpentry" [ref=e149]
+                - cell "Dec 7, 2026" [ref=e152]
+                - cell "Pending" [ref=e153]
+                - cell [ref=e158]:
+                  - button "View UI Review Beta" [ref=e159] [cursor=pointer]: View
+              - row [ref=e162]:
+                - cell "UR UI Review Alpha ui-review-alpha-1796626781664@example.test" [ref=e163]:
+                  - generic [ref=e164]:
+                    - generic [ref=e165]: UR
+                    - generic [ref=e166]:
+                      - strong [ref=e167]: UI Review Alpha
+                      - generic [ref=e168]: ui-review-alpha-1796626781664@example.test
+                - cell "Cleaning" [ref=e169]
+                - cell "Dec 7, 2026" [ref=e172]
+                - cell "Pending" [ref=e173]
+                - cell [ref=e178]:
+                  - button "View UI Review Alpha" [ref=e179] [cursor=pointer]: View
+      - contentinfo [ref=e182]:
+        - generic [ref=e183]: © 2025 Handy Pro Network
+        - generic [ref=e184]: Restricted administration workspace
+  - status [ref=e185]:
+    - generic [ref=e190]: Welcome back.
+    - button "Dismiss notification" [ref=e191] [cursor=pointer]

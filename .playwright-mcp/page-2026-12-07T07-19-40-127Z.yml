@@ -1,0 +1,52 @@
+- main [ref=e10]:
+  - generic [ref=e11]:
+    - link "Handy.Pro" [ref=e12] [cursor=pointer]:
+      - /url: /dashboard
+    - generic [ref=e17]:
+      - generic [ref=e18]: THE SERVICE PROFESSIONAL NETWORK
+      - heading [level=1] [ref=e19]:
+        - text: Good work deserves
+        - emphasis [ref=e20]: better opportunities.
+      - paragraph [ref=e21]: Build a trusted profile, share your expertise, and connect with people who value great work.
+      - generic [ref=e22]:
+        - generic [ref=e23]:
+          - generic [ref=e24]: JM
+          - generic [ref=e25]: AR
+          - generic [ref=e26]: SK
+        - generic [ref=e27]:
+          - generic [ref=e28]: ★★★★★
+          - generic [ref=e29]: Built for independent professionals
+    - generic [ref=e30]:
+      - generic [ref=e31]: © 2025 Handy Pro Network
+      - generic [ref=e32]: Secure provider access
+  - generic [ref=e33]:
+    - generic [ref=e34]:
+      - generic [ref=e35]:
+        - generic [ref=e40]: PROVIDER PORTAL
+        - heading "Welcome back" [level=2] [ref=e41]
+        - paragraph [ref=e42]: Sign in to manage your provider profile and application.
+      - generic [ref=e43]:
+        - generic [ref=e44]:
+          - generic [ref=e45]: Email address
+          - textbox "Email address" [ref=e46]:
+            - /placeholder: you@example.com
+        - generic [ref=e47]:
+          - generic [ref=e48]: Password
+          - textbox "Password" [ref=e49]:
+            - /placeholder: At least 8 characters
+        - button "Sign in" [ref=e50] [cursor=pointer]
+      - generic [ref=e53]:
+        - text: New to Handy Pro?
+        - link "Create an account" [ref=e54] [cursor=pointer]:
+          - /url: /register
+        - text: ·
+        - link "Admin" [ref=e55] [cursor=pointer]:
+          - /url: /admin/login
+    - generic [ref=e56]:
+      - text: By continuing, you agree to our
+      - link "Terms" [ref=e57] [cursor=pointer]:
+        - /url: "#terms"
+      - text: and
+      - link "Privacy Policy" [ref=e58] [cursor=pointer]:
+        - /url: "#privacy"
+      - text: .

@@ -1,0 +1,89 @@
+- generic [ref=f2e3]:
+  - complementary [ref=f2e4]:
+    - link "Handy.Pro ADMIN" [ref=f2e5] [cursor=pointer]:
+      - /url: /admin/dashboard
+      - generic [ref=f2e9]: Handy.Pro
+      - generic [ref=f2e10]: ADMIN
+    - generic [ref=f2e11]: ADMIN WORKSPACE
+    - navigation [ref=f2e12]:
+      - link "Dashboard" [ref=f2e13] [cursor=pointer]:
+        - /url: /admin/dashboard
+      - link "Providers" [ref=f2e20] [cursor=pointer]:
+        - /url: /admin/providers
+    - generic [ref=f2e27]:
+      - generic [ref=f2e33]:
+        - strong [ref=f2e34]: Administrator access
+        - generic [ref=f2e35]: Provider information is confidential.
+      - button "Sign out" [ref=f2e36] [cursor=pointer]
+      - generic [ref=f2e41]:
+        - generic [ref=f2e42]: PA
+        - generic [ref=f2e43]:
+          - strong [ref=f2e44]: Portal Admin
+          - generic [ref=f2e45]: Administrator
+  - generic [ref=f2e49]:
+    - banner [ref=f2e50]:
+      - generic [ref=f2e51]: Administration/Provider management
+      - generic [ref=f2e52]:
+        - generic [ref=f2e53]: Admin workspace
+        - generic [ref=f2e58]: Portal Admin
+        - generic [ref=f2e59]: PA
+    - main [ref=f2e60]:
+      - generic [ref=f2e586]:
+        - generic [ref=f2e587]:
+          - generic [ref=f2e588]: PROVIDER DIRECTORY
+          - heading "Provider management" [level=1] [ref=f2e589]
+          - paragraph [ref=f2e590]: Search, filter, and review provider applications.
+        - generic [ref=f2e591]: 2 providers
+      - generic [ref=f2e597]:
+        - generic [ref=f2e598]:
+          - generic [ref=f2e599]:
+            - textbox "Search provider name or email" [ref=f2e603]:
+              - /placeholder: Search by name or email
+            - generic [ref=f2e604]: ⌕
+          - generic [ref=f2e605]:
+            - generic [ref=f2e606]:
+              - combobox "Filter by status" [ref=f2e609] [cursor=pointer]:
+                - option "All statuses"
+                - option "Draft"
+                - option "Pending"
+                - option "Approved"
+                - option "Rejected" [selected]
+              - text: ⌄
+            - generic [ref=f2e610]:
+              - combobox "Filter by service category" [ref=f2e611] [cursor=pointer]:
+                - option "All categories" [selected]
+                - option "Plumbing"
+                - option "Electrical"
+                - option "Cleaning"
+                - option "Painting"
+                - option "Carpentry"
+                - option "Appliance Repair"
+                - option "Beauty and Wellness"
+                - option "Home Maintenance"
+                - option "Pest Control"
+                - option "Other"
+              - text: ⌄
+            - generic [ref=f2e612]:
+              - combobox "Sort by submission date" [ref=f2e613] [cursor=pointer]:
+                - option "Newest first" [selected]
+                - option "Oldest first"
+              - text: ⌄
+        - generic [ref=f2e688]:
+          - generic [ref=f2e689]: Filtered results
+          - button "Rejected" [ref=f2e690] [cursor=pointer]
+          - button "Clear all" [ref=f2e694] [cursor=pointer]
+        - generic [ref=f2e695]: Loading provider data…
+        - generic [ref=f2e666]:
+          - generic [ref=f2e667]:
+            - text: Showing
+            - strong [ref=f2e668]: 1–2
+            - text: of
+            - strong [ref=f2e669]: "2"
+            - text: providers
+          - generic [ref=f2e670]:
+            - button "Previous" [disabled] [ref=f2e671]
+            - generic [ref=f2e674]: Page 1 of 1
+            - button "Next" [disabled] [ref=f2e675]
+    - contentinfo [ref=f2e105]:
+      - generic [ref=f2e106]: © 2025 Handy Pro Network
+      - generic [ref=f2e107]: Restricted administration workspace

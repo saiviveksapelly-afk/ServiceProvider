@@ -1,0 +1,49 @@
+- main [ref=f2e707]:
+  - generic [ref=f2e708]:
+    - link "Handy.Pro" [ref=f2e709] [cursor=pointer]:
+      - /url: /dashboard
+    - generic [ref=f2e714]:
+      - generic [ref=f2e715]: SERVICE PROVIDER PORTAL · ADMIN
+      - heading [level=1] [ref=f2e716]:
+        - text: Better service,
+        - emphasis [ref=f2e717]: better supported.
+      - paragraph [ref=f2e718]: Review applications, verify professional details, and help great providers get started.
+      - generic [ref=f2e719]:
+        - generic [ref=f2e720]:
+          - generic [ref=f2e721]: JM
+          - generic [ref=f2e722]: AR
+          - generic [ref=f2e723]: SK
+        - generic [ref=f2e724]:
+          - generic [ref=f2e725]: ★★★★★
+          - generic [ref=f2e726]: A clearer view of every application
+    - generic [ref=f2e727]:
+      - generic [ref=f2e728]: © 2025 Handy Pro Network
+      - generic [ref=f2e729]: Secure admin access
+  - generic [ref=f2e730]:
+    - generic [ref=f2e731]:
+      - generic [ref=f2e732]:
+        - generic [ref=f2e737]: ADMINISTRATION
+        - heading "Admin sign in" [level=2] [ref=f2e738]
+        - paragraph [ref=f2e739]: Sign in with an administrator account to review applications.
+      - generic [ref=f2e740]:
+        - generic [ref=f2e741]:
+          - generic [ref=f2e742]: Email address
+          - textbox "Email address" [ref=f2e743]:
+            - /placeholder: you@example.com
+        - generic [ref=f2e744]:
+          - generic [ref=f2e745]: Password
+          - textbox "Password" [ref=f2e746]:
+            - /placeholder: At least 8 characters
+        - button "Sign in" [ref=f2e747] [cursor=pointer]
+      - generic [ref=f2e750]:
+        - text: Provider?
+        - link "Provider sign in" [ref=f2e751] [cursor=pointer]:
+          - /url: /login
+    - generic [ref=f2e752]:
+      - text: By continuing, you agree to our
+      - link "Terms" [ref=f2e753] [cursor=pointer]:
+        - /url: "#terms"
+      - text: and
+      - link "Privacy Policy" [ref=f2e754] [cursor=pointer]:
+        - /url: "#privacy"
+      - text: .

@@ -1,0 +1,209 @@
+- generic [ref=f7e10]:
+  - banner [ref=f7e11]:
+    - button "Toggle menu" [active] [ref=f7e12] [cursor=pointer]
+    - link "Handy.Pro" [ref=f7e16] [cursor=pointer]:
+      - /url: /dashboard
+    - button "UR" [ref=f7e21] [cursor=pointer]
+  - button "Close menu" [ref=f7e22] [cursor=pointer]
+  - complementary [ref=f7e23]:
+    - link "Handy.Pro" [ref=f7e24] [cursor=pointer]:
+      - /url: /dashboard
+    - generic [ref=f7e29]: WORKSPACE
+    - navigation [ref=f7e30]:
+      - link "Overview" [ref=f7e31] [cursor=pointer]:
+        - /url: /dashboard
+      - link "Complete profile" [ref=f7e38] [cursor=pointer]:
+        - /url: /profile/complete
+      - link "Edit profile" [ref=f7e44] [cursor=pointer]:
+        - /url: /profile/edit
+      - link "Application status" [ref=f7e49] [cursor=pointer]:
+        - /url: /application-status
+    - generic [ref=f7e55]:
+      - generic [ref=f7e61]:
+        - strong [ref=f7e62]: Need a hand?
+        - generic [ref=f7e63]: We’re here to help you get started.
+      - button "Sign out" [ref=f7e66] [cursor=pointer]
+      - generic [ref=f7e71]:
+        - generic [ref=f7e72]: UR
+        - generic [ref=f7e73]:
+          - strong [ref=f7e74]: UI Review Beta
+          - generic [ref=f7e75]: Service provider
+  - generic [ref=f7e78]:
+    - main [ref=f7e79]:
+      - generic [ref=f7e80]:
+        - generic [ref=f7e81]:
+          - generic [ref=f7e82]: YOUR DETAILS
+          - heading "Edit your profile" [level=1] [ref=f7e83]
+          - paragraph [ref=f7e84]: Tell customers what you do best. Save your progress and come back any time.
+        - generic [ref=f7e85]:
+          - generic [ref=f7e86]: Profile strength
+          - strong [ref=f7e87]: 92%
+      - generic [ref=f7e90]:
+        - generic [ref=f7e95]: Your application is approved. Profile changes are locked while it is being reviewed.
+        - link "View status" [ref=f7e96] [cursor=pointer]:
+          - /url: /application-status
+      - generic [ref=f7e99]:
+        - generic [ref=f7e100]:
+          - generic [ref=f7e101]:
+            - generic [ref=f7e107]:
+              - generic [ref=f7e108]: SECTION 01
+              - heading "Personal details" [level=2] [ref=f7e109]
+              - paragraph [ref=f7e110]: How customers and our team can reach you.
+            - generic [ref=f7e111]:
+              - generic [ref=f7e116]:
+                - strong [ref=f7e117]: Profile photo
+                - generic [ref=f7e118]: A clear, friendly photo helps build trust.
+                - generic [ref=f7e119]:
+                  - text: Upload photo
+                  - button "Upload photo" [disabled]
+              - generic [ref=f7e124]: JPG, PNG or WEBP · 5 MB max
+            - generic [ref=f7e125]:
+              - generic [ref=f7e126]:
+                - generic [ref=f7e127]: Full name
+                - textbox "Full name Managed from your account" [disabled] [ref=f7e128]: UI Review Beta
+                - generic [ref=f7e129]: Managed from your account
+              - generic [ref=f7e130]:
+                - generic [ref=f7e131]: Email address
+                - textbox "Email address Managed from your account" [disabled] [ref=f7e132]: ui-review-beta-1796626781664@example.test
+                - generic [ref=f7e133]: Managed from your account
+              - generic [ref=f7e134]:
+                - generic [ref=f7e135]:
+                  - text: Phone number
+                  - generic [ref=f7e136]: Required
+                - textbox "Phone number Required" [disabled] [ref=f7e137]:
+                  - /placeholder: +1 (555) 000-0000
+                  - text: +1 555 0200
+          - generic [ref=f7e138]:
+            - generic [ref=f7e145]:
+              - generic [ref=f7e146]: SECTION 02
+              - heading "Professional details" [level=2] [ref=f7e147]
+              - paragraph [ref=f7e148]: Help customers understand your skills and experience.
+            - generic [ref=f7e149]:
+              - generic [ref=f7e150]:
+                - text: Service categories
+                - generic [ref=f7e151]: Choose all that apply
+              - generic [ref=f7e152]:
+                - button "Plumbing" [disabled] [ref=f7e153]
+                - button "Electrical" [disabled] [ref=f7e155]
+                - button "Cleaning" [disabled] [ref=f7e157]
+                - button "Painting" [disabled] [ref=f7e159]
+                - button "Carpentry" [disabled] [ref=f7e161]
+                - button "Appliance Repair" [disabled] [ref=f7e165]
+                - button "Beauty and Wellness" [disabled] [ref=f7e167]
+                - button "Home Maintenance" [disabled] [ref=f7e169]
+                - button "Pest Control" [disabled] [ref=f7e171]
+                - button "Other" [disabled] [ref=f7e173]
+            - generic [ref=f7e175]:
+              - generic [ref=f7e176]:
+                - text: Skills
+                - generic [ref=f7e177]: Specific services you offer
+              - generic [ref=f7e178]:
+                - generic [ref=f7e179]: Installation
+                - generic [ref=f7e180]: Repair
+            - generic [ref=f7e182]:
+              - generic [ref=f7e183]:
+                - text: Years of experience
+                - generic [ref=f7e184]: Required
+              - generic [ref=f7e185]:
+                - spinbutton "Years of experience Required years" [disabled] [ref=f7e186]: "4"
+                - generic [ref=f7e187]: years
+            - generic [ref=f7e188]:
+              - generic [ref=f7e189]:
+                - text: Professional bio
+                - generic [ref=f7e190]: Required
+              - textbox "Professional bio Required 47/2,000" [disabled] [ref=f7e191]:
+                - /placeholder: Tell customers about your experience, the work you enjoy, and what makes your service special.
+                - text: A professional with practical field experience.
+              - generic [ref=f7e192]: 47/2,000
+          - generic [ref=f7e193]:
+            - generic [ref=f7e199]:
+              - generic [ref=f7e200]: SECTION 03
+              - heading "Service location" [level=2] [ref=f7e201]
+              - paragraph [ref=f7e202]: Where you’re available to take on work.
+            - generic [ref=f7e203]:
+              - generic [ref=f7e204]:
+                - text: Street address
+                - generic [ref=f7e205]: Required
+              - textbox "Street address Required" [disabled] [ref=f7e206]:
+                - /placeholder: Street and number
+                - text: 22 Audit Lane
+            - generic [ref=f7e207]:
+              - generic [ref=f7e208]:
+                - generic [ref=f7e209]:
+                  - text: City
+                  - generic [ref=f7e210]: Required
+                - textbox "City Required" [disabled] [ref=f7e211]:
+                  - /placeholder: City
+                  - text: Denver
+              - generic [ref=f7e212]:
+                - generic [ref=f7e213]:
+                  - text: State / region
+                  - generic [ref=f7e214]: Required
+                - textbox "State / region Required" [disabled] [ref=f7e215]:
+                  - /placeholder: State
+                  - text: Colorado
+              - generic [ref=f7e216]:
+                - generic [ref=f7e217]:
+                  - text: Postal code
+                  - generic [ref=f7e218]: Required
+                - textbox "Postal code Required" [disabled] [ref=f7e219]:
+                  - /placeholder: Postal code
+                  - text: "80202"
+          - generic [ref=f7e220]:
+            - generic [ref=f7e226]:
+              - generic [ref=f7e227]: SECTION 04
+              - heading "Verification documents" [level=2] [ref=f7e228]
+              - paragraph [ref=f7e229]: Your documents stay private and are only used to review your application.
+            - generic [ref=f7e230]:
+              - generic [ref=f7e231]:
+                - generic [ref=f7e236]:
+                  - strong [ref=f7e237]:
+                    - text: Identity verification
+                    - generic [ref=f7e238]: Required
+                  - generic [ref=f7e239]: Government-issued photo ID
+                  - link "identity.pdf" [ref=f7e241] [cursor=pointer]:
+                    - /url: /api/providers/me/documents/6b16595f3c74aaf8699a4612
+                - generic [ref=f7e247]:
+                  - text: Add another
+                  - button "Add another" [disabled]
+              - generic [ref=f7e249]:
+                - generic [ref=f7e254]:
+                  - strong [ref=f7e255]:
+                    - text: Address proof
+                    - generic [ref=f7e256]: Required
+                  - generic [ref=f7e257]: A recent bill, statement, or lease
+                  - link "address.pdf" [ref=f7e259] [cursor=pointer]:
+                    - /url: /api/providers/me/documents/6b16595f3c74aaf8699a4613
+                - generic [ref=f7e265]:
+                  - text: Add another
+                  - button "Add another" [disabled]
+              - generic [ref=f7e267]:
+                - generic [ref=f7e272]:
+                  - strong [ref=f7e273]: Additional documents
+                  - generic [ref=f7e274]: Certifications or supporting documents
+                - generic [ref=f7e275]:
+                  - text: Choose file
+                  - button "Choose file" [disabled]
+            - generic [ref=f7e277]: Documents are encrypted in transit and visible only to you and our verification team.
+        - complementary [ref=f7e283]:
+          - generic [ref=f7e284]:
+            - strong [ref=f7e288]: Profile strength
+            - generic [ref=f7e290]:
+              - strong [ref=f7e291]: 92%
+              - generic [ref=f7e292]: complete
+            - paragraph [ref=f7e293]: Complete each section to submit your application.
+            - generic [ref=f7e295]: APPLICATION CHECKLIST
+            - generic [ref=f7e296]: Contact details
+            - generic [ref=f7e300]: Profile photo
+            - generic [ref=f7e303]: Professional details
+            - generic [ref=f7e307]: Service location
+            - generic [ref=f7e311]: Verification documents
+          - generic [ref=f7e315]:
+            - strong [ref=f7e320]: Your information is safe
+            - paragraph [ref=f7e321]: Personal details and identity documents are protected and only shared with the review team.
+    - contentinfo [ref=f7e322]:
+      - generic [ref=f7e323]: © 2025 Handy Pro Network
+      - generic [ref=f7e324]:
+        - text: Need help?
+        - link "Contact support" [ref=f7e325] [cursor=pointer]:
+          - /url: mailto:support@handypro.example

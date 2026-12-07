@@ -1,0 +1,80 @@
+- generic [ref=f4e9]:
+  - generic [ref=f4e10]:
+    - complementary [ref=f4e11]:
+      - link "Handy.Pro" [ref=f4e12] [cursor=pointer]:
+        - /url: /dashboard
+      - generic [ref=f4e17]: WORKSPACE
+      - navigation [ref=f4e18]:
+        - link "Overview" [ref=f4e19] [cursor=pointer]:
+          - /url: /dashboard
+        - link "Complete profile" [ref=f4e26] [cursor=pointer]:
+          - /url: /profile/complete
+        - link "Edit profile" [ref=f4e33] [cursor=pointer]:
+          - /url: /profile/edit
+        - link "Application status" [ref=f4e38] [cursor=pointer]:
+          - /url: /application-status
+      - generic [ref=f4e44]:
+        - generic [ref=f4e50]:
+          - strong [ref=f4e51]: Need a hand?
+          - generic [ref=f4e52]: We’re here to help you get started.
+        - button "Sign out" [ref=f4e55] [cursor=pointer]
+        - generic [ref=f4e60]:
+          - generic [ref=f4e61]: JT
+          - generic [ref=f4e62]:
+            - strong [ref=f4e63]: Jordan Test Provider
+            - generic [ref=f4e64]: Service provider
+    - generic [ref=f4e67]:
+      - banner [ref=f4e68]:
+        - generic [ref=f4e69]: Provider portal/Application status
+        - generic [ref=f4e70]:
+          - generic [ref=f4e71]: Secure workspace
+          - generic [ref=f4e76]: Jordan Test Provider
+          - generic [ref=f4e77]: JT
+      - main [ref=f4e78]:
+        - generic [ref=f4e434]:
+          - generic [ref=f4e435]:
+            - generic [ref=f4e436]: APPLICATION
+            - heading "Application status" [level=1] [ref=f4e437]
+            - paragraph [ref=f4e438]: Stay up to date on your provider application and what comes next.
+          - generic [ref=f4e439]: In review
+        - generic [ref=f4e443]:
+          - generic [ref=f4e448]:
+            - generic [ref=f4e449]: CURRENT STATUS
+            - heading "In review" [level=2] [ref=f4e450]
+            - paragraph [ref=f4e451]: Your application is being reviewed by our team.
+          - generic [ref=f4e452]: Under review
+        - generic [ref=f4e456]:
+          - generic [ref=f4e457]:
+            - generic [ref=f4e459]:
+              - generic [ref=f4e460]: YOUR JOURNEY
+              - heading "Application timeline" [level=2] [ref=f4e461]
+            - generic [ref=f4e462]:
+              - generic [ref=f4e468]:
+                - strong [ref=f4e470]: Profile started
+                - paragraph [ref=f4e471]: Your provider profile has been created.
+              - generic [ref=f4e477]:
+                - generic [ref=f4e478]:
+                  - strong [ref=f4e479]: Application submitted
+                  - generic [ref=f4e480]: Dec 7, 2026
+                - paragraph [ref=f4e481]: Your application was sent to our review team.
+              - generic [ref=f4e485]:
+                - strong [ref=f4e487]: Application review
+                - paragraph [ref=f4e488]: Our team is reviewing your details.
+          - complementary [ref=f4e489]:
+            - generic [ref=f4e494]: WHAT HAPPENS NEXT
+            - heading "We’re reviewing your profile" [level=3] [ref=f4e495]
+            - paragraph [ref=f4e496]: Our verification team will review your details and documents. We’ll update your status here when the review is complete.
+        - generic [ref=f4e497]:
+          - generic [ref=f4e498]: Submitted
+          - strong [ref=f4e502]: Dec 7, 2026
+          - generic [ref=f4e503]: Service area
+          - strong [ref=f4e507]: Austin, Texas
+      - contentinfo [ref=f4e167]:
+        - generic [ref=f4e168]: © 2025 Handy Pro Network
+        - generic [ref=f4e169]:
+          - text: Need help?
+          - link "Contact support" [ref=f4e170] [cursor=pointer]:
+            - /url: mailto:support@handypro.example
+  - status [ref=f4e508]:
+    - generic [ref=f4e513]: Your application is now in review.
+    - button "Dismiss notification" [ref=f4e514] [cursor=pointer]

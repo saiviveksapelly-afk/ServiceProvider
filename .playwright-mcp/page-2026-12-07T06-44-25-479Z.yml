@@ -1,0 +1,121 @@
+- generic [ref=f2e2]:
+  - generic [ref=f2e3]:
+    - complementary [ref=f2e4]:
+      - link "Handy.Pro ADMIN" [ref=f2e5] [cursor=pointer]:
+        - /url: /admin/dashboard
+        - generic [ref=f2e9]: Handy.Pro
+        - generic [ref=f2e10]: ADMIN
+      - generic [ref=f2e11]: ADMIN WORKSPACE
+      - navigation [ref=f2e12]:
+        - link "Dashboard" [ref=f2e13] [cursor=pointer]:
+          - /url: /admin/dashboard
+        - link "Providers" [ref=f2e20] [cursor=pointer]:
+          - /url: /admin/providers
+      - generic [ref=f2e27]:
+        - generic [ref=f2e33]:
+          - strong [ref=f2e34]: Administrator access
+          - generic [ref=f2e35]: Provider information is confidential.
+        - button "Sign out" [ref=f2e36] [cursor=pointer]
+        - generic [ref=f2e41]:
+          - generic [ref=f2e42]: PA
+          - generic [ref=f2e43]:
+            - strong [ref=f2e44]: Portal Admin
+            - generic [ref=f2e45]: Administrator
+    - generic [ref=f2e49]:
+      - banner [ref=f2e50]:
+        - generic [ref=f2e51]: Administration/Provider management
+        - generic [ref=f2e52]:
+          - generic [ref=f2e53]: Admin workspace
+          - generic [ref=f2e58]: Portal Admin
+          - generic [ref=f2e59]: PA
+      - main [ref=f2e60]:
+        - generic [ref=f2e313]:
+          - generic [ref=f2e314]:
+            - generic [ref=f2e315]: PROVIDER DIRECTORY
+            - heading "Provider management" [level=1] [ref=f2e316]
+            - paragraph [ref=f2e317]: Search, filter, and review provider applications.
+          - generic [ref=f2e318]: 2 providers
+        - generic [ref=f2e324]:
+          - generic [ref=f2e325]:
+            - generic [ref=f2e326]:
+              - textbox "Search provider name or email" [ref=f2e330]:
+                - /placeholder: Search by name or email
+              - generic [ref=f2e331]: ⌕
+            - generic [ref=f2e332]:
+              - generic [ref=f2e333]:
+                - combobox "Filter by status" [ref=f2e336] [cursor=pointer]:
+                  - option "All statuses" [selected]
+                  - option "Draft"
+                  - option "Pending"
+                  - option "Approved"
+                  - option "Rejected"
+                - text: ⌄
+              - generic [ref=f2e337]:
+                - combobox "Filter by service category" [ref=f2e338] [cursor=pointer]:
+                  - option "All categories" [selected]
+                  - option "Plumbing"
+                  - option "Electrical"
+                  - option "Cleaning"
+                  - option "Painting"
+                  - option "Carpentry"
+                  - option "Appliance Repair"
+                  - option "Beauty and Wellness"
+                  - option "Home Maintenance"
+                  - option "Pest Control"
+                  - option "Other"
+                - text: ⌄
+              - generic [ref=f2e339]:
+                - combobox "Sort by submission date" [ref=f2e340] [cursor=pointer]:
+                  - option "Newest first" [selected]
+                  - option "Oldest first"
+                - text: ⌄
+          - table [ref=f2e342]:
+            - rowgroup [ref=f2e343]:
+              - row [ref=f2e344]:
+                - columnheader "Provider" [ref=f2e345]
+                - columnheader "Service category" [ref=f2e346]
+                - columnheader "Submission date" [ref=f2e347]
+                - columnheader "Application status" [ref=f2e348]
+                - columnheader "View" [ref=f2e349]
+            - rowgroup [ref=f2e351]:
+              - row [ref=f2e352]:
+                - cell "RR Riley Review portal-reject@example.test" [ref=f2e353]:
+                  - generic [ref=f2e354]:
+                    - generic [ref=f2e355]: RR
+                    - generic [ref=f2e356]:
+                      - strong [ref=f2e357]: Riley Review
+                      - generic [ref=f2e358]: portal-reject@example.test
+                - cell "Electrical" [ref=f2e359]
+                - cell "Dec 7, 2026" [ref=f2e362]
+                - cell "Pending" [ref=f2e363]
+                - cell [ref=f2e368]:
+                  - button "View Riley Review" [ref=f2e369] [cursor=pointer]: View
+              - row [ref=f2e372]:
+                - cell "CA Casey Approval portal-approve@example.test" [ref=f2e373]:
+                  - generic [ref=f2e374]:
+                    - generic [ref=f2e375]: CA
+                    - generic [ref=f2e376]:
+                      - strong [ref=f2e377]: Casey Approval
+                      - generic [ref=f2e378]: portal-approve@example.test
+                - cell "Plumbing" [ref=f2e379]
+                - cell "Dec 7, 2026" [ref=f2e382]
+                - cell "Approved" [ref=f2e383]
+                - cell [ref=f2e388]:
+                  - button "View Casey Approval" [ref=f2e389] [cursor=pointer]: View
+          - generic [ref=f2e392]:
+            - generic [ref=f2e393]:
+              - text: Showing
+              - strong [ref=f2e394]: 1–2
+              - text: of
+              - strong [ref=f2e395]: "2"
+              - text: providers
+            - generic [ref=f2e396]:
+              - button "Previous" [disabled] [ref=f2e397]
+              - generic [ref=f2e400]: Page 1 of 1
+              - button "Next" [disabled] [ref=f2e401]
+      - contentinfo [ref=f2e105]:
+        - generic [ref=f2e106]: © 2025 Handy Pro Network
+        - generic [ref=f2e107]: Restricted administration workspace
+  - status [ref=f2e404]:
+    - generic [ref=f2e409]: Provider application approved.
+    - button "Dismiss notification" [ref=f2e410] [cursor=pointer]

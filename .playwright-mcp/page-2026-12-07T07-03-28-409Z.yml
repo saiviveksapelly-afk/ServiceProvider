@@ -1,0 +1,133 @@
+- generic [ref=f4e10]:
+  - complementary [ref=f4e11]:
+    - link "Handy.Pro ADMIN" [ref=f4e12] [cursor=pointer]:
+      - /url: /admin/dashboard
+      - generic [ref=f4e16]: Handy.Pro
+      - generic [ref=f4e17]: ADMIN
+    - generic [ref=f4e18]: ADMIN WORKSPACE
+    - navigation [ref=f4e19]:
+      - link "Dashboard" [ref=f4e20] [cursor=pointer]:
+        - /url: /admin/dashboard
+      - link "Providers" [ref=f4e27] [cursor=pointer]:
+        - /url: /admin/providers
+    - generic [ref=f4e34]:
+      - generic [ref=f4e40]:
+        - strong [ref=f4e41]: Administrator access
+        - generic [ref=f4e42]: Provider information is confidential.
+      - button "Sign out" [ref=f4e43] [cursor=pointer]
+      - generic [ref=f4e48]:
+        - generic [ref=f4e49]: UA
+        - generic [ref=f4e50]:
+          - strong [ref=f4e51]: UI Audit Admin
+          - generic [ref=f4e52]: Administrator
+  - generic [ref=f4e56]:
+    - banner [ref=f4e57]:
+      - generic [ref=f4e58]: Administration/Provider review
+      - generic [ref=f4e59]:
+        - generic [ref=f4e60]: Admin workspace
+        - generic [ref=f4e65]: UI Audit Admin
+        - generic [ref=f4e66]: UA
+    - main [ref=f4e67]:
+      - generic [ref=f4e68]:
+        - link "Back to providers" [ref=f4e69] [cursor=pointer]:
+          - /url: /admin/providers
+        - generic [ref=f4e72]: Provider review
+      - generic [ref=f4e73]:
+        - generic [ref=f4e78]:
+          - generic [ref=f4e79]: PROVIDER APPLICATION
+          - heading "UI Review Beta" [level=1] [ref=f4e80]
+          - generic [ref=f4e81]: ui-review-beta-1796626781664@example.test · +1 555 0200
+        - generic [ref=f4e82]: Pending
+        - generic [ref=f4e86]:
+          - button "Reject application" [ref=f4e87] [cursor=pointer]
+          - button "Approve provider" [active] [ref=f4e88] [cursor=pointer]
+      - generic [ref=f4e92]:
+        - generic [ref=f4e93]:
+          - generic [ref=f4e94]:
+            - generic [ref=f4e100]:
+              - generic [ref=f4e101]: PERSONAL INFORMATION
+              - heading "Contact details" [level=2] [ref=f4e102]
+            - generic [ref=f4e103]:
+              - generic [ref=f4e104]:
+                - generic [ref=f4e105]: Full name
+                - strong [ref=f4e106]: UI Review Beta
+              - generic [ref=f4e107]:
+                - generic [ref=f4e108]: Email address
+                - strong [ref=f4e109]: ui-review-beta-1796626781664@example.test
+              - generic [ref=f4e110]:
+                - generic [ref=f4e111]: Phone number
+                - strong [ref=f4e112]: +1 555 0200
+              - generic [ref=f4e113]:
+                - generic [ref=f4e114]: Application submitted
+                - strong [ref=f4e115]: Dec 7, 2026
+          - generic [ref=f4e116]:
+            - generic [ref=f4e123]:
+              - generic [ref=f4e124]: PROFESSIONAL PROFILE
+              - heading "Services and experience" [level=2] [ref=f4e125]
+            - generic [ref=f4e126]:
+              - generic [ref=f4e127]:
+                - generic [ref=f4e128]: Years of experience
+                - strong [ref=f4e129]: 4 years
+              - generic [ref=f4e130]:
+                - generic [ref=f4e131]: Service categories
+                - strong [ref=f4e132]: Carpentry
+              - generic [ref=f4e133]:
+                - generic [ref=f4e134]: Skills
+                - generic [ref=f4e135]:
+                  - generic [ref=f4e136]: Installation
+                  - generic [ref=f4e137]: Repair
+              - generic [ref=f4e138]:
+                - generic [ref=f4e139]: Professional bio
+                - paragraph [ref=f4e140]: A professional with practical field experience.
+          - generic [ref=f4e141]:
+            - generic [ref=f4e147]:
+              - generic [ref=f4e148]: SERVICE AREA
+              - heading "Location" [level=2] [ref=f4e149]
+            - generic [ref=f4e155]:
+              - strong [ref=f4e156]: Denver, Colorado
+              - paragraph [ref=f4e157]: 22 Audit Lane · 80202
+          - generic [ref=f4e158]:
+            - generic [ref=f4e164]:
+              - generic [ref=f4e165]: PRIVATE VERIFICATION
+              - heading "Uploaded documents" [level=2] [ref=f4e166]
+              - paragraph [ref=f4e167]: Visible to authorized administrators only.
+            - generic [ref=f4e168]:
+              - generic [ref=f4e169]:
+                - generic [ref=f4e174]:
+                  - strong [ref=f4e175]: Identity verification
+                  - generic [ref=f4e176]: identity.pdf · Uploaded Dec 7, 2026
+                - link "View document" [ref=f4e177] [cursor=pointer]:
+                  - /url: /api/admin/providers/6b16595f3c74aaf8699a4611/documents/6b16595f3c74aaf8699a4612
+              - generic [ref=f4e180]:
+                - generic [ref=f4e185]:
+                  - strong [ref=f4e186]: Address proof
+                  - generic [ref=f4e187]: address.pdf · Uploaded Dec 7, 2026
+                - link "View document" [ref=f4e188] [cursor=pointer]:
+                  - /url: /api/admin/providers/6b16595f3c74aaf8699a4611/documents/6b16595f3c74aaf8699a4613
+        - complementary [ref=f4e191]:
+          - generic [ref=f4e192]:
+            - generic [ref=f4e193]: REVIEW SUMMARY
+            - heading "Application status" [level=2] [ref=f4e194]
+            - generic [ref=f4e195]: Pending
+            - generic [ref=f4e199]:
+              - generic [ref=f4e200]: Submitted
+              - strong [ref=f4e201]: Dec 7, 2026
+            - generic [ref=f4e202]:
+              - generic [ref=f4e203]: Last reviewed
+              - strong [ref=f4e204]: —
+            - generic [ref=f4e205]:
+              - button "Approve provider" [ref=f4e206] [cursor=pointer]
+              - button "Reject application" [ref=f4e210] [cursor=pointer]
+          - generic [ref=f4e217]:
+            - strong [ref=f4e218]: Confidential information
+            - paragraph [ref=f4e219]: Profile details and identity documents are private. Handle all application data securely.
+      - dialog "Approve this provider?" [ref=f4e224]:
+        - button "Close dialog" [ref=f4e225] [cursor=pointer]
+        - heading "Approve this provider?" [level=2] [ref=f4e233]
+        - paragraph [ref=f4e234]: This will approve UI Review Beta and lock their profile from further edits.
+        - generic [ref=f4e235]:
+          - button "Cancel" [ref=f4e236] [cursor=pointer]
+          - button "Approve provider" [ref=f4e237] [cursor=pointer]
+    - contentinfo [ref=f4e220]:
+      - generic [ref=f4e221]: © 2025 Handy Pro Network
+      - generic [ref=f4e222]: Restricted administration workspace
